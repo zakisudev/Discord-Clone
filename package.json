@@ -4,9 +4,9 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "node discord-backend/server.js",
+    "start": "node init && node discord-backend/server.js",
     "server": "nodemon discord-backend/server.js",
-    "build": "npm install && npm install --prefix discord-frontend && npm run build --prefix discord-frontend"
+    "build": "node init && npm install && npm install --prefix discord-frontend && npm run build --prefix discord-frontend"
   },
   "keywords": [],
   "author": "",
